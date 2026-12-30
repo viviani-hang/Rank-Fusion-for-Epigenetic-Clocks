@@ -2,11 +2,6 @@
 
 **A Consensus-Driven Rank Fusion Framework for Biological Aging from Multiple Epigenetic Clocks**
 
-This archive contains the R code for the model-based simulations and
-semi-synthetic experiments in the main paper and Supplement Sections S2
-and S3.2. It also includes a synthetic reference dataset and code to draw
-the six experimental figures.
-
 **Data availability.** The original ELEMENT data cannot be shared publicly.
 All 525 profiles in `synthetic.csv` are artificial. Both experiments fit
 parts of their data-generating models to the reference profiles. The public
@@ -15,9 +10,6 @@ specific to the supplied synthetic data. Its numerical results will differ
 from those reported in the paper.
 
 ## Quick start
-
-Extract the ZIP into a single folder. In R or RStudio, set that folder as
-the working directory. Keep the three R scripts and `synthetic.csv` together.
 
 Install any missing packages once.
 
@@ -52,8 +44,6 @@ the corresponding outputs, so copy any results you want to keep first.
 | `simulation.R` | Shared statistical methods, model-based simulations, weighting comparisons, and the full workflow |
 | `semi_synthetic.R` | Semi-synthetic generation, rank recovery, tail F-scores, and integrated alpha-precision |
 | `plots.R` | Four local concordance figures and two F-score figures from saved CSV summaries |
-
-From the R console, run only the blocks you need.
 
 ```r
 # Model-based simulations
